@@ -1,3 +1,6 @@
+> [!Note]
+> The OS/RX project is currently still migrating its source code and license disclaimers to GitHub, as such some files may not be available just yet.
+
 # Requirements
 To use this software you require:
 - An x64 or i686 Live image of OS/RX 25 or newer
